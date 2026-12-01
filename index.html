@@ -523,7 +523,7 @@ window.processarGPS = function(chipId, d) {
   if (d.fonte !== undefined) v.fonte = d.fonte;
 
   if (!v.velBuffer) v.velBuffer = [];
-  if (d.spd !== undefined && d.spd <= 20) {
+  if (d.spd !== undefined && d.spd <= 200) {
     v.velBuffer.push(d.spd);
     if (v.velBuffer.length > 5) v.velBuffer.shift();
   }
